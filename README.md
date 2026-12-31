@@ -36,4 +36,4 @@ The script chooses one pair of counts per year and month, calculates that month'
 
 The calculation treats each evening and overnight count within its supplied bounds as admissible. It is designed for separate indicators and small sets of monthly bounds. Cases that share an underlying hourly observation can require additional logical restrictions.
 
-Reuse terms for the repository code are pending. Code and documentation were prepared with AI assistance.
+Reuse terms for the repository code are pending.
